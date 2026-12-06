@@ -20,7 +20,12 @@ PUSH_INTERVAL = 60
 # key   : API 返回的 opt_id（"000A" ~ "000G"），可以从抓包里的 "opt_id" 字段确认
 # value : 该选项对应的 CSV 文件完整路径（Windows 示例；Linux/macOS 请改成 /home/xxx/...）
 OPTION_FILE_MAP = {
-    "000A": r"D:\fansign\ing\cye_br1208\CYE线下团签.csv"
+    "000A": r"D:\fansign\ing\cye_br1208\MINWOOK影通.csv",
+    "000B": r"D:\fansign\ing\cye_br1208\JINGXIANG影通.csv",
+    "000C": r"D:\fansign\ing\cye_br1208\YEOJUN影通.csv",
+    "000D": r"D:\fansign\ing\cye_br1208\SUNGMIN影通.csv",
+    "000E": r"D:\fansign\ing\cye_br1208\SEUNGHO影通.csv",
+    "000F": r"D:\fansign\ing\cye_br1208\YOUNGBAE影通.csv"
 }
 
 # 没匹配到 opt_id 时，统一写到这个文件（可自定义）
@@ -49,34 +54,35 @@ headers = {
 
 # ========== Cookies（保持原样，请定期更新） ==========
 cookies = {
-    "_fwb": "33C7kmCKPmroNREFFdzESJ.1760455807491",
-    "analytics_longterm": "analytics_longterm.beatroad_2.E6A62AE.1760455810919",
-    "CVID_Y": "CVID_Y.535755404a5a515d6c02.1796537555653",
-    "siteLT": "dd4aeff5-5c7e-67f0-4cf9-f3c9e1d79337",
-    "CFAE_CUK1Y": "CFAE_CUK1Y.beatroad_1.QK5QE2N.1761025757505",
-    "wcs_bt": "undefined:1785295412|undefined:1785295392|unknown:1778812704",
-    "_fbp": "fb.2.1796209178176.45477580536263206.AQYCAQMD",
-    "ECSESSID": "87s7qklu5nmesnrav8nmh43svfb7h9uv",
+    "_fwb": "13ibgjHCkuAEdPolDwAbnR.1765691846331",
+    "CUK45": "cuk45_beatroad_b7igvjdugra5frfbn5dj43srg49b8p2k",
+    "CUK2Y": "cuk2y_beatroad_b7igvjdugra5frfbn5dj43srg49b8p2k",
+    "siteLT": "b9004890-def9-440c-749a-bff530f42990",
+    "analytics_longterm": "analytics_longterm.beatroad_2.ABF6AE4.1765691848484",
+    "CVID_Y": "CVID_Y.535755404a5a515d6c02.1796540128330",
+    "CFAE_CUK1Y": "CFAE_CUK1Y.beatroad_1.J44095N.1776845869118",
+    "ECSESSID": "san4tkvkka71cfrcpjabrmam0kt79j1i",
     "isviewtype": "pc",
     "ec_ipad_device": "F",
-    "wish_id": "8dbe2296ea768aa1894ef242c294a125",
-    "siteSID": "75ff0b83-7dee-d3e5-4a4e-0f0ba699a1a0",
-    "analytics_session_id": "analytics_session_id.beatroad_2.6E8E99C.1796537494832",
-    "CVID": "CVID.535755404a5a515d6c02.1796537494832",
-    "recent_plist2": "10973%7C10972%7C10996%7C10997%7C11072%7C11068%7C11071%7C11070%7C11104%7C11118%7C11119%7C11128%7C11139%7C11140%7C11154%7C11165%7C11248%7C11284%7C11283%7C11282%7C11324%7C11371%7C11392%7C11473%7C11482%7C11605%7C11617%7C11631%7C11628%7C11678%7C11667%7C11673%7C11708%7C11770%7C11771%7C11769%7C11784%7C11792%7C11834%7C11845%7C11892%7C11907%7C11958%7C12021%7C12035%7C12068%7C12078%7C12077%7C12109%7C12114",
-    "org_phpsess_id_2": "87s7qklu5nmesnrav8nmh43svfb7h9uv",
-    "fb_event_id": "event_id.beatroad.2.60HNYJBD2GJGVP7993Z1X15ORJT3LU",
+    "wish_id": "cfe484f0f317d41fc0db7ab9dffd93b0",
+    "_fbp": "fb.2.1796539654356.331062983640247243.AQYCAQMD",
+    "siteSID": "e57d4dbe-5546-d204-3b40-8f12cf9a50d5",
+    "analytics_session_id": "analytics_session_id.beatroad_2.E5FF1D7.1796539654351",
+    "CVID": "CVID.535755404a5a515d6c02.1796539654351",
+    "recent_plist2": "10151%7C10939%7C10928%7C11163%7C11169%7C11249%7C11322%7C11371%7C11423%7C11474%7C11522%7C11607%7C11623%7C11627%7C11667%7C11666%7C11792%7C11791%7C11835%7C11844%7C11893%7C11913%7C12023%7C12038%7C12111%7C12116",
+    "org_phpsess_id_2": "san4tkvkka71cfrcpjabrmam0kt79j1i",
+    "fb_event_id": "event_id.beatroad.2.VF1PJ7B18GFMQ9QVGLPSUBCM5GC3VDI6",
     "return_url": "%2Forder%2Forderform.html%3Fbasket_type%3DA0000%26delvtype%3DB",
-    "login_provider_2": "%7B%22member_id%22%3A%22qq35142634515152%22%2C%22provider%22%3Anull%2C%22client_id%22%3Anull%7D",
+    "login_provider_2": "%7B%22member_id%22%3A%22qq12345678912018%22%2C%22provider%22%3Anull%2C%22client_id%22%3Anull%7D",
     "ec_login_recent_2": "id",
     "iscache": "F",
     "ec_mem_level": "2",
-    "PHPSESSVERIFY": "1d0342696b3ca97968dd316076ab22b0",
-    "fb_external_id": "ccd90dbcd056173b970c5d4c3a2c04579110630c0a0f3462b984a6cab980bdb3",
+    "PHPSESSVERIFY": "aeb6389cc40ddb59fe57fe2e1ec1cee9",
+    "fb_external_id": "d3146263b591c397b8197ec3a2a9f2243cb494f7704c2709d17d333fe7d151bd",
     "couponcount_2": "0",
     "atl_epcheck": "1",
     "atl_option": "1%2C1%2CH",
-    "basketprice_2": "%26%2336%3B7.82",
+    "basketprice_2": "%26%2336%3B46.92",
     "ec_async_cache_avail_mileage_2": "0.00",
     "ec_async_cache_used_mileage_2": "0.00",
     "ec_async_cache_returned_mileage_2": "0",
