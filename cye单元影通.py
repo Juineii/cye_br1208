@@ -20,7 +20,7 @@ PUSH_INTERVAL = 60
 # key   : API 返回的 opt_id（"000A" ~ "000G"），可以从抓包里的 "opt_id" 字段确认
 # value : 该选项对应的 CSV 文件完整路径（Windows 示例；Linux/macOS 请改成 /home/xxx/...）
 OPTION_FILE_MAP = {
-    "000A": r"D:\fansign\ing\cye_br1208\MINWOOK&SEUNGHO影通.csv",
+    "000D": r"D:\fansign\ing\cye_br1208\MINWOOK&SEUNGHO影通.csv",
     "000B": r"D:\fansign\ing\cye_br1208\JINGXIANG&YEOJUN影通.csv",
     "000C": r"D:\fansign\ing\cye_br1208\SUNGMIN&YOUNGBAE影通.csv"
 }
