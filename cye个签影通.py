@@ -25,7 +25,7 @@ OPTION_FILE_MAP = {
     "000C": r"D:\fansign\ing\cye_br1208\YEOJUN影通.csv",
     "000D": r"D:\fansign\ing\cye_br1208\SUNGMIN影通.csv",
     "000E": r"D:\fansign\ing\cye_br1208\SEUNGHO影通.csv",
-    "000F": r"D:\fansign\ing\cye_br1208\YOUNGBAE影通.csv"
+    "000H": r"D:\fansign\ing\cye_br1208\YOUNGBAE影通.csv"
 }
 
 # 没匹配到 opt_id 时，统一写到这个文件（可自定义）
